@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Legit Susu Pursuit</title>
+  <meta name="description" content="Contact Legit Susu Pursuit in Koforidua and Accra. Call 054 972 7274 / 050 781 7999, chat on WhatsApp or email Legitsusupursuit@gmail.com.">
+  <meta name="theme-color" content="#1B4D2C">
+  <!-- Favicons: cropped from the round coin badge -->
+  <link rel="icon" href="images/favicon.ico" sizes="48x48">
+  <link rel="icon" href="images/favicon.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- Google Font: Poppins (only the weights we use, to keep it light) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
+  <!-- Shared stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Header & navigation (same on every page) ===== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="index.html" class="logo" aria-label="Legit Susu Pursuit home">
+          <img class="logo__icon" src="images/logo-badge.png" width="40" height="40" alt="">
+        <span class="logo__text">Legit Susu <span>Pursuit</span></span>
+      </a>
+
+      <!-- Hamburger button: shown on screens below 768px -->
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a class="nav__link" href="index.html">Home</a></li>
+        <li><a class="nav__link" href="about.html">About</a></li>
+        <li><a class="nav__link" href="services.html">Services</a></li>
+        <li><a class="nav__link" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===== Page banner ===== -->
+    <section class="page-banner" aria-labelledby="page-title">
+      <div class="container">
+        <h1 id="page-title">Contact Us</h1>
+        <p>Questions, partnerships or help starting a group? We'd love to hear from you.</p>
+      </div>
+    </section>
+
+    <!-- ===== Form + contact details ===== -->
+    <section class="section" aria-labelledby="form-title">
+      <div class="container split contact-layout">
+
+        <!-- Contact form (no backend yet: JS validates it and shows a message) -->
+        <div class="card">
+          <h2 id="form-title">Send us a message</h2>
+          <p class="section__intro">Fields marked <span class="required" aria-hidden="true">*</span> are required.</p>
+
+          <div class="form-success" id="form-success" role="status" tabindex="-1" hidden>
+            <span aria-hidden="true">&#10003;</span>
+            <span>Thank you! Your message has been received. Our team will get back to you within one working day.</span>
+          </div>
+
+          <form class="form" id="contact-form" novalidate>
+            <div class="form__group">
+              <label for="fullName">Full name <span class="required" aria-hidden="true">*</span></label>
+              <input type="text" id="fullName" name="fullName" autocomplete="name" required aria-describedby="fullName-error">
+              <p class="form__error" id="fullName-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form__group">
+              <label for="phone">Phone number <span class="required" aria-hidden="true">*</span></label>
+              <p class="form__hint" id="phone-hint">10 digits starting with 0, e.g. 0241234567</p>
+              <input type="tel" id="phone" name="phone" inputmode="numeric" autocomplete="tel" placeholder="024XXXXXXX" required aria-describedby="phone-hint phone-error">
+              <p class="form__error" id="phone-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form__group">
+              <label for="email">Email (optional)</label>
+              <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error">
+              <p class="form__error" id="email-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form__group">
+              <label for="subject">Subject <span class="required" aria-hidden="true">*</span></label>
+              <select id="subject" name="subject" required aria-describedby="subject-error">
+                <option value="">Choose a subject</option>
+                <option value="general">General enquiry</option>
+                <option value="start-group">Start a group</option>
+                <option value="partnership">Partnership</option>
+                <option value="support">Support</option>
+              </select>
+              <p class="form__error" id="subject-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form__group">
+              <label for="message">Message <span class="required" aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+              <p class="form__error" id="message-error" aria-live="polite"></p>
+            </div>
+
+            <button type="submit" class="btn btn--primary">Send message</button>
+          </form>
+        </div>
+
+        <!-- Contact details -->
+        <div>
+          <h2>Contact details</h2>
+          <ul class="contact-list" style="margin-bottom: 2rem;">
+            <li class="contact-item">
+            <span class="contact-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+            <div><strong>Phone</strong><a href="tel:+233549727274">054 972 7274</a> / <a href="tel:+233507817999">050 781 7999</a></div>
+          </li>
+            <li class="contact-item">
+            <span class="contact-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l1.9-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></span>
+            <div><strong>WhatsApp</strong><a href="https://wa.me/Trudy_21?s=p" target="_blank" rel="noopener">Chat with us on WhatsApp</a></div>
+          </li>
+            <li class="contact-item">
+            <span class="contact-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></span>
+            <div><strong>Email</strong><a href="mailto:Legitsusupursuit@gmail.com">Legitsusupursuit@gmail.com</a></div>
+          </li>
+            <li class="contact-item">
+            <span class="contact-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div><strong>Office address</strong><span>Koforidua &amp; Accra, Ghana</span></div>
+          </li>
+            <li class="contact-item">
+            <span class="contact-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <div><strong>Working hours</strong><span>Mon to Fri: 8:00am to 5:00pm<br>Sat: 9:00am to 1:00pm</span></div>
+          </li>
+          </ul>
+
+          <!-- Map placeholder. Later, replace this div with an embedded map, e.g.
+               <iframe src="https://www.google.com/maps/embed?pb=..." title="Legit Susu Pursuit office on a map"
+                       width="100%" height="260" style="border:0" loading="lazy"></iframe> -->
+          <div class="map-placeholder" role="img" aria-label="Map placeholder: Legit Susu Pursuit offices in Koforidua and Accra, Ghana">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <strong>Map coming soon</strong>
+            <span>Koforidua &amp; Accra, Ghana</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <!-- Brand -->
+        <div>
+          <a href="index.html" class="logo" aria-label="Legit Susu Pursuit home">
+          <img class="logo__icon" src="images/logo-badge.png" width="40" height="40" alt="">
+            <span class="logo__text">Legit Susu <span>Pursuit</span></span>
+          </a>
+          <p class="footer__tagline">A trusted savings community in Ghana. #NoAzaaa, We Deliver.</p>
+        </div>
+        <!-- Contact info -->
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="tel:+233549727274">054 972 7274</a> / <a href="tel:+233507817999">050 781 7999</a></li>
+            <li><a href="mailto:Legitsusupursuit@gmail.com">Legitsusupursuit@gmail.com</a></li>
+            <li>Koforidua &amp; Accra, Ghana</li>
+          </ul>
+        </div>
+
+        <!-- Social icons (simple inline SVGs) -->
+        <div>
+          <h2>Follow us</h2>
+          <div class="social">
+            <a href="#" aria-label="Legit Susu Pursuit on Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v8h4v-8H17l.5-4h-4V8.8c0-.5.3-.8.5-.8z"/></svg>
+            </a>
+            <a href="#" aria-label="Legit Susu Pursuit on X">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4 3h4.6l4.1 5.8L17.8 3H20l-6.3 7.3L21 21h-4.6l-4.5-6.3L6.3 21H4l6.9-7.9z"/></svg>
+            </a>
+            <a href="#" aria-label="Legit Susu Pursuit on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            </a>
+            <a href="https://wa.me/Trudy_21?s=p" target="_blank" rel="noopener" aria-label="Chat with Legit Susu Pursuit on WhatsApp">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-2-2l.8-1-1-2z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <!-- The year is filled in by js/main.js -->
+        <p>&copy; <span id="year">2026</span> Legit Susu Pursuit. All rights reserved.</p>
+        <p>Designed and built by JayTech-GH 0245239239</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared script, loaded with defer so it never blocks the page -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
